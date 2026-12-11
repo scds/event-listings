@@ -1,13 +1,5 @@
 [
   {
-    "title": "Introduction to SQL",
-    "start": "2026-12-10T13:30:00-05:00",
-    "url": "https://libcal.mcmaster.ca/event/4053035",
-    "location": "",
-    "image": "https://devgj00vx92jb.cloudfront.net/misc/4102/events/7565/2026_09_09_11_52_41.png",
-    "description": "<p>Learn the fundamentals of Structured Query Language (SQL) through a hands-on introduction using SQLite Online, a free, browser-based environment that requires no software installation. This beginner-friendly workshop will introduce participants to the basic concepts of relational databases and provide practical experience writing and running SQL queries.</p>\n\n<p>Participants will learn how to retrieve, filter, sort, and summarize data using SQL and will work through examples using a sample database. The workshop will also introduce concepts such as tables, fields, records, primary keys, and relationships between tables. By the end of the session, participants will have a foundation for using SQL to explore and analyze structured research data.</p>\n\n<p>By the end of the workshop, participants will be able to:</p>\n\n<ol>\n\t<li>Explain basic relational database concepts, including tables, records, fields, and keys.</li>\n\t<li>Navigate and use SQLite Online to create and run SQL queries.</li>\n\t<li>Write basic SQL queries using SELECT and FROM.</li>\n\t<li>Filter and sort data using WHERE and ORDER BY.</li>\n\t<li>Use SQL functions to summarize and aggregate data, including COUNT, SUM, AVG, MIN, and MAX.</li>\n\t<li>Group and summarize data using GROUP BY.</li>\n\t<li>Combine information from multiple tables using basic JOIN operations.</li>\n\t<li>Apply SQL queries to explore and extract information from structured datasets.</li>\n</ol>\n\n<p><strong>Details:</strong>&nbsp;Any preparatory work for the session can be found on its <a href=\"https://learn.scds.ca/dmds26-27/sql.html\">information page</a>.&nbsp;This virtual workshop will be recorded and shared on the same page, and discoverable via the Sherman Centre&#39;s&nbsp;<a href=\"https://scds.ca/searchable-online-learning/\">Online Learning Catalogue.</a></p>\n\n<p><strong>Certificate Eligibility:</strong>&nbsp;This workshop is eligible for the Sherman Centre&#39;s certificate program. For more information, visit&nbsp;<a href=\"http://scds.ca/certificate-program\">scds.ca/certificate-program</a>. It is also eligible for the Canadian Certificate for Digital Humanities. To learn more, visit&nbsp;<a href=\"http://ccdhhn.ca/\">ccdhhn.ca</a>&nbsp;or contact&nbsp;<a href=\"mailto:scds@mcmaster.ca\">scds@mcmaster.ca</a>.</p>"
-  },
-  {
     "title": "Visualizing and Analyzing Networks with Gephi",
     "start": "2027-01-07T13:00:00-05:00",
     "url": "https://libcal.mcmaster.ca/event/4053041",
